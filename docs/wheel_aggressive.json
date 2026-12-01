@@ -1,19 +1,17 @@
 {
   "enabled": true,
-  "total_premium_collected": 24905.0,
-  "total_realized_pnl": 22292.0,
-  "option_positions": [],
-  "pending_orders": [
+  "total_premium_collected": 25169.0,
+  "total_realized_pnl": 22556.0,
+  "option_positions": [
     {
       "underlying": "RIOT",
       "type": "call",
       "strike": 24.0,
       "expiration": "2026-12-18",
-      "limit": 0.21,
-      "status": "new",
-      "side": "sell"
+      "qty": -12.0
     }
   ],
+  "pending_orders": [],
   "symbols": [
     {
       "symbol": "MARA",
@@ -24,9 +22,9 @@
     },
     {
       "symbol": "RIOT",
-      "state": "ORDER_PENDING",
-      "premium_collected": 7065.0,
-      "realized_pnl": 5877.0,
+      "state": "CALL_OPEN",
+      "premium_collected": 7329.0,
+      "realized_pnl": 6141.0,
       "orphaned": false
     },
     {
