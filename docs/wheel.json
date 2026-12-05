@@ -4,13 +4,6 @@
   "total_realized_pnl": 273.0,
   "option_positions": [
     {
-      "underlying": "F",
-      "type": "call",
-      "strike": 13.0,
-      "expiration": "2026-12-04",
-      "qty": -1.0
-    },
-    {
       "underlying": "KEY",
       "type": "put",
       "strike": 19.0,
@@ -50,7 +43,7 @@
     },
     {
       "symbol": "F",
-      "state": "CALL_OPEN",
+      "state": "LONG_STOCK",
       "premium_collected": 145.0,
       "realized_pnl": 47.0,
       "orphaned": false
