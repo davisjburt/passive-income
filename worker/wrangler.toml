@@ -17,7 +17,8 @@ compatibility_date = "2026-06-01"
 # Verify after any change: the Cron Triggers panel in the Cloudflare dashboard
 # shows a "Next:" date -- confirm it lands on a weekday.
 [triggers]
-crons = ["*/5 13-21 * * 2-6"]
+# PAUSED 2026-12-07. To resume, restore: crons = ["*/5 13-21 * * 2-6"]
+crons = []
 
 [observability.logs]
 enabled = false
