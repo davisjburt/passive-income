@@ -1,8 +1,15 @@
 {
   "enabled": true,
-  "total_premium_collected": 669.0,
-  "total_realized_pnl": 273.0,
+  "total_premium_collected": 679.0,
+  "total_realized_pnl": 283.0,
   "option_positions": [
+    {
+      "underlying": "F",
+      "type": "call",
+      "strike": 13.0,
+      "expiration": "2027-01-15",
+      "qty": -1.0
+    },
     {
       "underlying": "KEY",
       "type": "put",
@@ -43,9 +50,9 @@
     },
     {
       "symbol": "F",
-      "state": "LONG_STOCK",
-      "premium_collected": 145.0,
-      "realized_pnl": 47.0,
+      "state": "CALL_OPEN",
+      "premium_collected": 155.0,
+      "realized_pnl": 57.0,
       "orphaned": false
     },
     {
