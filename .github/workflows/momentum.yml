@@ -1,16 +1,20 @@
 name: momentum
 
-# Unlike the wheel accounts, this strategy only acts once a month, so it runs
-# once a day (not every 5 min) -- momentum_run.py itself no-ops on every call
-# except the first one in a new calendar month. No Cloudflare Worker needed:
-# a single daily best-effort GitHub cron is plenty reliable at this frequency
-# (the 5-min case needed the Worker specifically because GitHub's own cron
-# gets coalesced/dropped often at short intervals -- daily doesn't have that
-# problem).
+# RETIRED 2026-07-24: the momentum account's Alpaca API keys were rotated and
+# the bot is no longer authorized to trade it. The daily schedule below is
+# disabled so this workflow never runs automatically (a run would only fail
+# auth against the stale ALPACA_MOMENTUM_* secret anyway). The account stays
+# visible in the dashboard, frozen on its last committed snapshot
+# (docs/momentum_momentum.json). Bot code is left intact; to reactivate,
+# restore the schedule trigger and update the ALPACA_MOMENTUM_* repo secrets.
+#
+# Original behavior: unlike the wheel accounts, this strategy only acts once a
+# month, so it ran once a day (not every 5 min) -- momentum_run.py itself
+# no-ops on every call except the first one in a new calendar month.
 
 on:
-  schedule:
-    - cron: "30 14 * * 1-5"  # ~10:30am ET (14:30 UTC), safely after the 9:30am open
+  # schedule:
+  #   - cron: "30 14 * * 1-5"  # ~10:30am ET (14:30 UTC), safely after the 9:30am open
   workflow_dispatch: {}
 
 concurrency:
